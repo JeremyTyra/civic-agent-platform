@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brindlemoor Civic Agent · fictional demo</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="mark" aria-hidden="true"></span>
+      <div><strong>Brindlemoor Civic Agent</strong><small>Reference implementation · fictional county · synthetic data</small></div>
+    </div>
+    <div class="top-right">
+      <span class="pill" id="mode-pill" title="Offline deterministic agent. No language model, no external API calls.">Simulation mode · offline</span>
+      <button class="btn ghost" id="voice-btn" title="Live ElevenLabs voice requires credentials">Live voice</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="chat card" aria-label="Conversation">
+      <div class="card-head">
+        <h2>Conversation</h2>
+        <div class="actions">
+          <label class="check" title="Uses your browser's built-in speech synthesis. Not ElevenLabs."><input type="checkbox" id="speak"> Speak replies (browser voice)</label>
+          <button class="btn ghost" id="new-session">New session</button>
+        </div>
+      </div>
+      <div class="notice">This is a demonstration with invented data. It is not a government system. Try the prompts below.</div>
+      <div class="messages" id="messages" aria-live="polite"></div>
+      <div class="chips" id="chips"></div>
+      <form class="composer" id="composer">
+        <input id="input" autocomplete="off" maxlength="1000" placeholder="Ask about permits, benefits, appointments, or an application…" aria-label="Message">
+        <button class="btn primary" type="submit" id="send">Send</button>
+      </form>
+    </section>
+
+    <section class="inspect card" aria-label="Agent inspector">
+      <nav class="tabs" id="tabs" role="tablist"></nav>
+      <div class="panel" id="panel"></div>
+    </section>
+  </main>
+
+  <footer class="foot">Fictional demonstration. Not affiliated with or approved by any government. No real personal data is used. Source: github.com/JeremyTyra/civic-agent-platform</footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>
