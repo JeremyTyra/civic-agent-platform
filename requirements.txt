@@ -1,0 +1,4 @@
+# Companion libraries pinned to reviewed commits (GitHub source archives, so no git client is required).
+agent-guardrails @ https://github.com/JeremyTyra/agent-guardrails/archive/63c9fdaaa11aa535efd69b9748899642dd1d3e83.zip
+agent-evals @ https://github.com/JeremyTyra/agent-evals/archive/9e1359345407f6fcd10b3e06b3fd0c2c38070759.zip
+minimcp @ https://github.com/JeremyTyra/mcp-stdio-server/archive/13277db6b8cffc07d12d4f71e15b3afc18a6e11d.zip
