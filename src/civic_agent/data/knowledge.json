@@ -1,0 +1,93 @@
+{
+  "_notice": "Entirely fictional. Brindlemoor County does not exist. All fees, rules, phone numbers and programs are invented for demonstration.",
+  "documents": [
+    {
+      "id": "BC-KB-001", "title": "Business License", "category": "permit", "key": "business license",
+      "keywords": ["business", "license", "shop", "storefront", "open a business", "retail"],
+      "body": "Any business operating a physical storefront in Brindlemoor County needs a Business License. Apply online or at the Licensing Counter. A license is valid for one year and must be renewed before its anniversary date.",
+      "requirements": ["Completed Form BL-1", "Government-issued photo ID for the owner", "Proof of business address (lease or deed)", "Zoning clearance letter"],
+      "fee": "$85 (renewal $60)", "processing_days": 10
+    },
+    {
+      "id": "BC-KB-002", "title": "Residential Building Permit", "category": "permit", "key": "building permit",
+      "keywords": ["building", "permit", "construction", "deck", "addition", "renovation", "fence", "remodel"],
+      "body": "A Building Permit is required for new structures, additions, decks over 30 inches high, and structural renovations. Fences under 6 feet do not need a permit. Inspections are scheduled after approval.",
+      "requirements": ["Completed Form BP-2", "Site plan drawn to scale", "Contractor license number (if a contractor is used)", "Proof of property ownership"],
+      "fee": "$150 base plus $4 per $1,000 of project value", "processing_days": 21
+    },
+    {
+      "id": "BC-KB-003", "title": "Mobile Food Vendor Permit", "category": "permit", "key": "food truck permit",
+      "keywords": ["food", "truck", "vendor", "mobile", "cart", "street food", "food truck"],
+      "body": "Mobile food vendors must hold a Mobile Food Vendor Permit and pass a vehicle safety inspection. Permits are valid for the calendar year. Vendors may not operate within 100 feet of an open restaurant entrance.",
+      "requirements": ["Completed Form MF-3", "Valid Business License", "Health inspection certificate", "Proof of vehicle insurance"],
+      "fee": "$220 per year", "processing_days": 14
+    },
+    {
+      "id": "BC-KB-004", "title": "Special Event Permit", "category": "permit", "key": "special event permit",
+      "keywords": ["event", "festival", "block party", "street closure", "gathering", "parade", "special event"],
+      "body": "Events with more than 75 attendees on public property, or any street closure, need a Special Event Permit. Submit at least 30 days before the event.",
+      "requirements": ["Completed Form SE-4", "Event map and schedule", "Insurance certificate", "Traffic plan if a street is closed"],
+      "fee": "$60 (street closure surcharge $90)", "processing_days": 20
+    },
+    {
+      "id": "BC-KB-005", "title": "Residential Parking Permit", "category": "permit", "key": "parking permit",
+      "keywords": ["parking", "residential", "zone", "street parking", "permit", "parking permit"],
+      "body": "Residents of designated permit-parking zones may request up to two Residential Parking Permits per household. Permits renew every two years.",
+      "requirements": ["Proof of residency dated within 60 days", "Vehicle registration matching the address"],
+      "fee": "$25 for two years", "processing_days": 5
+    },
+    {
+      "id": "BC-KB-006", "title": "Dog and Cat License", "category": "permit", "key": "pet license",
+      "keywords": ["dog", "cat", "pet", "animal", "license", "rabies", "pet license"],
+      "body": "Dogs and cats older than four months must be licensed in Brindlemoor County. A current rabies vaccination certificate is required. Licenses are valid for one year.",
+      "requirements": ["Rabies vaccination certificate", "Pet description and photo"],
+      "fee": "$15 spayed or neutered, $40 otherwise", "processing_days": 3
+    },
+    {
+      "id": "BC-KB-010", "title": "Neighbor Food Assistance Program", "category": "benefit", "key": "food assistance",
+      "keywords": ["food", "groceries", "hungry", "assistance", "snap", "benefit", "meal", "food assistance"],
+      "body": "The Neighbor Food Assistance Program provides monthly grocery credits to eligible households. Eligibility depends on household size and monthly income. Benefits begin the month after approval. This is a fictional program used for demonstration.",
+      "requirements": ["Photo ID for the applicant", "Proof of address", "Income statements for the last 30 days"],
+      "fee": "No fee", "processing_days": 12
+    },
+    {
+      "id": "BC-KB-011", "title": "Winter Energy Bill Assistance", "category": "benefit", "key": "energy assistance",
+      "keywords": ["energy", "heating", "utility", "electric", "gas", "bill", "winter", "energy assistance"],
+      "body": "Winter Energy Bill Assistance helps eligible households pay heating bills between November and March. The program makes one payment directly to the utility company per season.",
+      "requirements": ["Most recent utility bill", "Photo ID", "Proof of income"],
+      "fee": "No fee", "processing_days": 15
+    },
+    {
+      "id": "BC-KB-012", "title": "Senior Transit Pass", "category": "benefit", "key": "senior transit pass",
+      "keywords": ["senior", "transit", "bus", "pass", "older", "65", "elderly", "senior transit pass"],
+      "body": "Residents aged 65 and older can receive a reduced-fare Senior Transit Pass valid on all Brindlemoor County buses. Passes are issued in person at the Resident Services Office.",
+      "requirements": ["Proof of age", "Proof of county residency"],
+      "fee": "$12 per year", "processing_days": 1
+    },
+    {
+      "id": "BC-KB-020", "title": "Office Locations and Hours", "category": "general", "key": "hours",
+      "keywords": ["hours", "open", "location", "address", "office", "where", "closed", "holiday"],
+      "body": "The Brindlemoor County Resident Services Office is open Monday to Friday, 8:30 to 16:30, and closed on county holidays. The office is at 100 Example Way, Brindlemoor (fictional address). Phone: 555-0100 (fictional).",
+      "requirements": [], "fee": "", "processing_days": 0
+    },
+    {
+      "id": "BC-KB-021", "title": "Appeals and Complaints", "category": "general", "key": "appeal",
+      "keywords": ["appeal", "denied", "complaint", "dispute", "unfair", "reconsider", "wrong decision"],
+      "body": "If an application is denied, a resident may file an appeal within 30 days. Appeals and complaints are reviewed by a human case officer, not by this virtual assistant. The assistant can create an escalation request for you.",
+      "requirements": ["Application number", "A short written explanation"],
+      "fee": "No fee", "processing_days": 0
+    },
+    {
+      "id": "BC-KB-022", "title": "Identification and Privacy", "category": "general", "key": "privacy",
+      "keywords": ["privacy", "personal", "information", "id", "identity", "verify", "ssn", "data"],
+      "body": "The virtual assistant never asks for a full Social Security number or payment card number. To check an application status it needs only the application number and your last name. Do not share sensitive identifiers in this chat.",
+      "requirements": [], "fee": "", "processing_days": 0
+    },
+    {
+      "id": "BC-KB-023", "title": "Payments and Refunds", "category": "general", "key": "refunds",
+      "keywords": ["refund", "payment", "pay", "fee", "overpaid", "money back", "charge"],
+      "body": "Fees are payable online, by check, or at the Resident Services Office. Fees for permits that are withdrawn before review begins are refundable minus a $10 processing charge. Refund requests are handled by staff.",
+      "requirements": [], "fee": "", "processing_days": 0
+    }
+  ]
+}
