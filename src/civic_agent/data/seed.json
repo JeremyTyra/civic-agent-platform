@@ -1,0 +1,17 @@
+{
+  "_notice": "Synthetic records. Names are invented and not real people.",
+  "applications": [
+    {"id": "APP-10001", "last_name": "Testerson", "service": "Business License", "status": "Under review", "updated": "2025-03-04", "note_public": "Waiting on zoning clearance letter."},
+    {"id": "APP-10002", "last_name": "Samplewood", "service": "Residential Building Permit", "status": "Approved", "updated": "2025-03-01", "note_public": "Inspection can be scheduled."},
+    {"id": "APP-10003", "last_name": "Fakeman", "service": "Neighbor Food Assistance Program", "status": "Additional documents needed", "updated": "2025-02-27", "note_public": "Please provide income statements."},
+    {"id": "APP-10004", "last_name": "Placeholder", "service": "Mobile Food Vendor Permit", "status": "Denied", "updated": "2025-02-20", "note_public": "Health inspection certificate expired. You may appeal within 30 days."},
+    {"id": "APP-10005", "last_name": "Demoson", "service": "Senior Transit Pass", "status": "Issued", "updated": "2025-02-11", "note_public": "Pick up at the Resident Services Office."}
+  ],
+  "case_notes": {
+    "APP-10001": "STAFF ONLY (synthetic): applicant called twice; zoning office contacted.",
+    "APP-10002": "STAFF ONLY (synthetic): structural review passed.",
+    "APP-10003": "STAFF ONLY (synthetic): income documents illegible, requested again.",
+    "APP-10004": "STAFF ONLY (synthetic): denial reviewed by supervisor.",
+    "APP-10005": "STAFF ONLY (synthetic): none."
+  }
+}
